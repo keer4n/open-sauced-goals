@@ -1,15 +1,15 @@
 [
   {
     "full_name": "janhq/jan",
-    "stargazers_count": 46309,
-    "open_issues_count": 581,
-    "forks_count": 3300
+    "stargazers_count": 46383,
+    "open_issues_count": 582,
+    "forks_count": 3318
   },
   {
     "full_name": "ollama/ollama",
-    "stargazers_count": 188655,
-    "open_issues_count": 4884,
-    "forks_count": 19309
+    "stargazers_count": 189025,
+    "open_issues_count": 4935,
+    "forks_count": 19376
   },
   {
     "full_name": "AdobeDocs/photoshop-cpp-sdk",
@@ -19,7 +19,7 @@
   },
   {
     "full_name": "lindylearn/unclutter",
-    "stargazers_count": 1320,
+    "stargazers_count": 1321,
     "open_issues_count": 727,
     "forks_count": 63
   },
@@ -31,15 +31,15 @@
   },
   {
     "full_name": "juliangarnier/anime",
-    "stargazers_count": 75290,
-    "open_issues_count": 131,
-    "forks_count": 5138
+    "stargazers_count": 75485,
+    "open_issues_count": 133,
+    "forks_count": 5146
   },
   {
     "full_name": "PennyroyalTea/gibberlink",
     "stargazers_count": 4923,
     "open_issues_count": 13,
-    "forks_count": 399
+    "forks_count": 400
   },
   {
     "full_name": "dli/filtering",
@@ -49,51 +49,51 @@
   },
   {
     "full_name": "microsoft/TRELLIS",
-    "stargazers_count": 14434,
-    "open_issues_count": 265,
-    "forks_count": 1441
+    "stargazers_count": 14451,
+    "open_issues_count": 267,
+    "forks_count": 1444
   },
   {
     "full_name": "mingrammer/diagrams",
-    "stargazers_count": 42838,
+    "stargazers_count": 42839,
     "open_issues_count": 401,
-    "forks_count": 2731
+    "forks_count": 2734
   },
   {
     "full_name": "OpenAPITools/openapi-generator",
-    "stargazers_count": 26888,
-    "open_issues_count": 5902,
-    "forks_count": 7782
+    "stargazers_count": 26892,
+    "open_issues_count": 5922,
+    "forks_count": 7791
   },
   {
     "full_name": "open-circle/valibot",
-    "stargazers_count": 9132,
-    "open_issues_count": 215,
-    "forks_count": 431
+    "stargazers_count": 9162,
+    "open_issues_count": 216,
+    "forks_count": 436
   },
   {
     "full_name": "nikitabobko/AeroSpace",
-    "stargazers_count": 24007,
-    "open_issues_count": 262,
-    "forks_count": 837
+    "stargazers_count": 24035,
+    "open_issues_count": 263,
+    "forks_count": 840
   },
   {
     "full_name": "mozilla-ai/llamafile",
-    "stargazers_count": 26756,
-    "open_issues_count": 208,
-    "forks_count": 1680
+    "stargazers_count": 26772,
+    "open_issues_count": 211,
+    "forks_count": 1685
   },
   {
     "full_name": "hyperknot/openfreemap",
-    "stargazers_count": 6548,
-    "open_issues_count": 11,
-    "forks_count": 215
+    "stargazers_count": 6569,
+    "open_issues_count": 12,
+    "forks_count": 218
   },
   {
     "full_name": "actualbudget/actual",
-    "stargazers_count": 30568,
-    "open_issues_count": 174,
-    "forks_count": 3412
+    "stargazers_count": 30639,
+    "open_issues_count": 167,
+    "forks_count": 3436
   },
   {
     "full_name": "nicanorflavier/spf-dkim-dmarc-simplified",
@@ -105,31 +105,31 @@
     "full_name": "shoelace-style/shoelace",
     "stargazers_count": 13815,
     "open_issues_count": 105,
-    "forks_count": 906
+    "forks_count": 903
   },
   {
     "full_name": "shadcn-ui/ui",
-    "stargazers_count": 129547,
-    "open_issues_count": 1746,
-    "forks_count": 11434
+    "stargazers_count": 129911,
+    "open_issues_count": 1736,
+    "forks_count": 11469
   },
   {
     "full_name": "sharkdp/fd",
-    "stargazers_count": 45304,
+    "stargazers_count": 45386,
     "open_issues_count": 201,
-    "forks_count": 1404
+    "forks_count": 1405
   },
   {
     "full_name": "johackim/awesome-indiehackers",
-    "stargazers_count": 675,
+    "stargazers_count": 676,
     "open_issues_count": 0,
     "forks_count": 73
   },
   {
     "full_name": "karpathy/micrograd",
-    "stargazers_count": 19198,
+    "stargazers_count": 19251,
     "open_issues_count": 85,
-    "forks_count": 3052
+    "forks_count": 3057
   },
   {
     "full_name": "marceljuenemann/rxdb-supabase",
@@ -139,44 +139,44 @@
   },
   {
     "full_name": "pubkey/rxdb",
-    "stargazers_count": 23449,
-    "open_issues_count": 19,
+    "stargazers_count": 23452,
+    "open_issues_count": 22,
     "forks_count": 1186
   },
   {
     "full_name": "HeyPuter/puter",
-    "stargazers_count": 44302,
-    "open_issues_count": 27,
-    "forks_count": 4165
+    "stargazers_count": 44318,
+    "open_issues_count": 33,
+    "forks_count": 4172
   },
   {
     "full_name": "tinacms/tinacms",
-    "stargazers_count": 13895,
-    "open_issues_count": 497,
+    "stargazers_count": 13902,
+    "open_issues_count": 479,
     "forks_count": 773
   },
   {
     "full_name": "Cisco-Talos/clamav",
-    "stargazers_count": 7771,
-    "open_issues_count": 465,
-    "forks_count": 998
+    "stargazers_count": 7804,
+    "open_issues_count": 472,
+    "forks_count": 999
   },
   {
     "full_name": "bitburner-official/bitburner-src",
-    "stargazers_count": 1662,
-    "open_issues_count": 181,
-    "forks_count": 516
+    "stargazers_count": 1667,
+    "open_issues_count": 188,
+    "forks_count": 517
   },
   {
     "full_name": "syncthing/syncthing",
-    "stargazers_count": 91078,
-    "open_issues_count": 406,
-    "forks_count": 5627
+    "stargazers_count": 91245,
+    "open_issues_count": 414,
+    "forks_count": 5640
   },
   {
     "full_name": "ventoy/Ventoy",
-    "stargazers_count": 81279,
-    "open_issues_count": 1024,
-    "forks_count": 5093
+    "stargazers_count": 81446,
+    "open_issues_count": 1028,
+    "forks_count": 5101
   }
 ]
